@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Daily Word",
+    "slug": "daily-word",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.dailyword"
+    },
+    "android": {
+      "package": "com.yourcompany.dailyword",
+      "adaptiveIcon": {
+        "backgroundColor": "#FAF6EC",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
