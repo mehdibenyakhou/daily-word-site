@@ -2,7 +2,7 @@
 
 **One word puzzle. Every day.** Unscramble five words, build your streak, and share your result — a calm two-minute daily ritual that plays offline, with no account needed.
 
-**▶️ Live demo:** https://merry-alfajores-6d8492.netlify.app/
+**▶️ Live demo:** https://mehdidailygame.netlify.app/
 
 <p align="center">
   <img src="screenshots/home.png" width="23%" alt="Home screen" />
